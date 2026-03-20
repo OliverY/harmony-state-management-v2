@@ -1,0 +1,16 @@
+.DS_Store
+*.skill
+
+# Local development docs and memory
+docs-dev/
+tests/
+memory/
+MEMORY.md
+screenshots/
+
+# Local reference checkout
+harmony-next.skills-master/
+
+# Optional local environment files
+.env
+.env.*
