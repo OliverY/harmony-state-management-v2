@@ -2,6 +2,9 @@
 
 `harmony-state-management-v2` 是一个面向 AI 编程助手的 HarmonyOS 状态管理专家 skill，聚焦**鸿蒙官方状态管理 API V2** 的使用规范、迁移评估和 V1/V2 过渡策略。
 
+> 感谢与推荐：本项目在鸿蒙离线文档导航与 skill 组织思路上，受益于 [linhay/harmony-next.skills](https://github.com/linhay/harmony-next.skills)。
+> 如果你需要更完整的 HarmonyOS NEXT 离线参考，也推荐同时关注和使用这个项目。
+
 它不是完整的 API 文档库。它的核心价值是：
 
 - 新页面、新组件、新基础库接口默认走状态管理 V2
